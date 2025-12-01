@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DASHBOARD MODUL 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav>
+        <h1>Cyber Academy Anime Update!</h1>
+    </nav>
+
+    <div class="dashboard-container">
+        
+        <main class="main-content">
+            <h2>🔥 Anime Ongoing Season Ini</h2>
+            <div id="anime-list" class="grid-container">
+                <p class="loading">Memuat data anime...</p>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="gacha-card">
+                <h2>🎲 Gacha Character</h2>
+                <div id="gacha-result">
+                    <div class="placeholder-box">?</div>
+                    <p>Siapa Partner 2D kamu hari ini?</p>
+                </div>
+                <button onclick="gachaCharacter()">ROLL SEKARANG!</button>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

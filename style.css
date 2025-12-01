@@ -1,0 +1,88 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f0f12; /* Dark Mode */
+    color: #eee;
+}
+
+nav {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-bottom: 2px solid #ffcb05;
+    text-align: center;
+}
+
+/* Layout Dashboard: Kiri Konten, Kanan Sidebar */
+.dashboard-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* Kolom Kiri (List Anime) - Mengambil sisa ruang (70-75%) */
+.main-content {
+    flex: 3; 
+}
+
+/* Grid System untuk Kartu Anime */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.anime-card {
+    background: #25252b;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+.anime-card:hover { transform: translateY(-5px); }
+.anime-card img { width: 100%; height: 220px; object-fit: cover; }
+.anime-info { padding: 10px; }
+.anime-info h3 { font-size: 0.9em; margin-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rating { color: #ffcb05; font-size: 0.8em; font-weight: bold; }
+
+/* Kolom Kanan (Sidebar Gacha) - Ukuran tetap (25-30%) */
+.sidebar {
+    flex: 1;
+}
+
+/* Desain Kartu Gacha */
+.gacha-card {
+    background: #1e1e24;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #333;
+    position: sticky; /* Biar tetap ngikut pas scroll */
+    top: 20px; 
+}
+
+.gacha-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin: 10px 0;
+    border: 2px solid #ffcb05;
+}
+
+button {
+    background-color: #ffcb05;
+    border: none;
+    padding: 10px 20px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+button:hover { background-color: #e6b800; }
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+    .dashboard-container { flex-direction: column-reverse; } /* Gacha pindah ke atas di HP */
+}
